@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects - Shrey Shah</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">SS</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="projects.html" class="nav-link active">Projects</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-aos="fade-up">My <span class="gradient-text">Projects</span></h1>
+            <p class="page-subtitle" data-aos="fade-up" data-aos-delay="200">A collection of my web development work</p>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects-section">
+        <div class="container">
+            <!-- Project 1: Crypto Messenger -->
+            <div class="project-detail-card" data-aos="fade-up">
+                <div class="project-detail-image">
+                    <div class="project-image-bg crypto-bg">
+                        <i class="fas fa-lock"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://shreyshah110.github.io/cryptoMessenger/" target="_blank" class="project-visit-btn">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Visit Website</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-detail-content">
+                    <div class="project-number">01</div>
+                    <h2 class="project-detail-title">Crypto Messenger</h2>
+                    <p class="project-detail-description">
+                        A secure messaging application that implements encryption techniques to protect user 
+                        communications. Features include real-time messaging interface, encryption/decryption 
+                        functionality, and a clean, intuitive user experience. Built with vanilla JavaScript 
+                        and modern CSS animations.
+                    </p>
+                    <div class="project-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Secure message encryption</li>
+                            <li><i class="fas fa-check"></i> Real-time messaging interface</li>
+                            <li><i class="fas fa-check"></i> Responsive design</li>
+                            <li><i class="fas fa-check"></i> Clean and intuitive UI</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech-stack">
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://shreyshah110.github.io/cryptoMessenger/" target="_blank" class="btn btn-primary">
+                            <i class="fas fa-globe"></i>
+                            <span>Live Demo</span>
+                        </a>
+                        <a href="https://github.com/shreyshah110/cryptoMessenger" target="_blank" class="btn btn-secondary">
+                            <i class="fab fa-github"></i>
+                            <span>View Code</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 2: Food Flex -->
+            <div class="project-detail-card reverse" data-aos="fade-up">
+                <div class="project-detail-image">
+                    <div class="project-image-bg food-bg">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://foodflex1.netlify.app/" target="_blank" class="project-visit-btn">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Visit Website</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-detail-content">
+                    <div class="project-number">02</div>
+                    <h2 class="project-detail-title">Food Flex</h2>
+                    <p class="project-detail-description">
+                        A modern food ordering platform featuring an attractive menu display, shopping cart 
+                        functionality, and smooth user interactions. The website includes category filtering, 
+                        item search, and a responsive design that works seamlessly across all devices. 
+                        Implements modern CSS techniques and JavaScript for dynamic content.
+                    </p>
+                    <div class="project-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Dynamic menu system</li>
+                            <li><i class="fas fa-check"></i> Shopping cart functionality</li>
+                            <li><i class="fas fa-check"></i> Category filtering</li>
+                            <li><i class="fas fa-check"></i> Mobile-responsive design</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech-stack">
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://foodflex1.netlify.app/" target="_blank" class="btn btn-primary">
+                            <i class="fas fa-globe"></i>
+                            <span>Live Demo</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 3: Pet Mart -->
+            <div class="project-detail-card" data-aos="fade-up">
+                <div class="project-detail-image">
+                    <div class="project-image-bg pet-bg">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://devarsh2007.github.io/petmart/" target="_blank" class="project-visit-btn">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Visit Website</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-detail-content">
+                    <div class="project-number">03</div>
+                    <h2 class="project-detail-title">Pet Mart</h2>
+                    <p class="project-detail-description">
+                        An e-commerce platform designed for pet supplies featuring product catalogs, detailed 
+                        product pages, and shopping cart integration. Built with Bootstrap for rapid development 
+                        and responsive design. Includes category navigation, product filtering, and a user-friendly 
+                        checkout process. Collaborated with team members to deliver this project.
+                    </p>
+                    <div class="project-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Product catalog system</li>
+                            <li><i class="fas fa-check"></i> Shopping cart integration</li>
+                            <li><i class="fas fa-check"></i> Category filtering</li>
+                            <li><i class="fas fa-check"></i> Bootstrap responsive layout</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech-stack">
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="tech-tag"><i class="fab fa-bootstrap"></i> Bootstrap</span>
+                            <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://devarsh2007.github.io/petmart/" target="_blank" class="btn btn-primary">
+                            <i class="fas fa-globe"></i>
+                            <span>Live Demo</span>
+                        </a>
+                        <a href="https://github.com/devarsh2007/petmart" target="_blank" class="btn btn-secondary">
+                            <i class="fab fa-github"></i>
+                            <span>View Code</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Project 4: Portfolio Website -->
+            <div class="project-detail-card reverse" data-aos="fade-up">
+                <div class="project-detail-image">
+                    <div class="project-image-bg portfolio-bg">
+                        <i class="fas fa-laptop-code"></i>
+                    </div>
+                    <div class="project-overlay">
+                        <a href="https://shreyshah110.github.io/shreyshah2/" target="_blank" class="project-visit-btn">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span>Visit Website</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="project-detail-content">
+                    <div class="project-number">04</div>
+                    <h2 class="project-detail-title">Previous Portfolio</h2>
+                    <p class="project-detail-description">
+                        My previous portfolio website showcasing my early work and skills. Features a clean 
+                        design with smooth animations, project showcases, and contact information. This project 
+                        helped me understand the fundamentals of web design and user experience. Includes 
+                        sections for about me, skills, projects, and contact information.
+                    </p>
+                    <div class="project-features">
+                        <h4>Key Features:</h4>
+                        <ul>
+                            <li><i class="fas fa-check"></i> Clean and modern design</li>
+                            <li><i class="fas fa-check"></i> Smooth scroll animations</li>
+                            <li><i class="fas fa-check"></i> Project showcase</li>
+                            <li><i class="fas fa-check"></i> Responsive layout</li>
+                        </ul>
+                    </div>
+                    <div class="project-tech-stack">
+                        <h4>Technologies:</h4>
+                        <div class="tech-tags">
+                            <span class="tech-tag"><i class="fab fa-html5"></i> HTML5</span>
+                            <span class="tech-tag"><i class="fab fa-css3-alt"></i> CSS3</span>
+                            <span class="tech-tag"><i class="fab fa-js"></i> JavaScript</span>
+                        </div>
+                    </div>
+                    <div class="project-links">
+                        <a href="https://shreyshah110.github.io/shreyshah2/" target="_blank" class="btn btn-primary">
+                            <i class="fas fa-globe"></i>
+                            <span>Live Demo</span>
+                        </a>
+                        <a href="https://github.com/shreyshah110/shreyshah2" target="_blank" class="btn btn-secondary">
+                            <i class="fab fa-github"></i>
+                            <span>View Code</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Like What You See? <span class="gradient-text">Let's Work Together!</span></h2>
+                <p>I'm always open to discussing new projects and creative ideas.</p>
+                <a href="contact.html" class="btn btn-primary-large">
+                    <span>Start a Conversation</span>
+                    <i class="fas fa-paper-plane"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">
+                        <span class="logo-bracket">&lt;</span>
+                        <span class="logo-text">Shrey Shah</span>
+                        <span class="logo-bracket">/&gt;</span>
+                    </h3>
+                    <p>Frontend Web Developer passionate about creating beautiful and functional web experiences.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/shreyshah110" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/shreyshah-88b6513a1" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:sshrey962@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> sshrey962@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Bhavnagar, Gujarat, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shrey Shah. Crafted with <i class="fas fa-heart"></i> and passion</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>

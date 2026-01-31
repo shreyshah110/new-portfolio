@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Shrey Shah</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Orbitron:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg">
+        <div class="gradient-orb orb-1"></div>
+        <div class="gradient-orb orb-2"></div>
+        <div class="gradient-orb orb-3"></div>
+        <canvas id="particleCanvas"></canvas>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">SS</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link active">About</a></li>
+                <li><a href="projects.html" class="nav-link">Projects</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="navToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title" data-aos="fade-up">About <span class="gradient-text">Me</span></h1>
+            <p class="page-subtitle" data-aos="fade-up" data-aos-delay="200">Get to know more about my journey and skills</p>
+        </div>
+    </section>
+
+    <!-- About Content -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image-section" data-aos="fade-right">
+                    <div class="about-image-wrapper">
+                        <div class="about-image-bg"></div>
+                        <div class="profile-image">
+                            <div class="profile-glow-about"></div>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="floating-badge badge-1">
+                            <i class="fas fa-code"></i>
+                            <span>Frontend Dev</span>
+                        </div>
+                        <div class="floating-badge badge-2">
+                            <i class="fas fa-graduation-cap"></i>
+                            <span>Student</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-text-section" data-aos="fade-left">
+                    <h2 class="about-heading">Hello! I'm <span class="gradient-text">Shrey Shah</span></h2>
+                    <p class="about-description">
+                        I am a <strong>Diploma IT student</strong> currently in my 6th semester at 
+                        <strong>Gyanmanjari Innovative University</strong>, Bhavnagar, Gujarat. My passion 
+                        lies in creating beautiful, responsive, and user-friendly web experiences.
+                    </p>
+                    <p class="about-description">
+                        My journey into web development began with curiosity and has evolved into a deep 
+                        commitment to mastering frontend technologies. I specialize in building intuitive 
+                        user interfaces that not only look great but also provide seamless user experiences.
+                    </p>
+                    <p class="about-description">
+                        I have worked on multiple frontend projects including <strong>food ordering platforms</strong>, 
+                        <strong>e-commerce websites</strong>, and <strong>secure messaging applications</strong>. 
+                        Each project has strengthened my practical skills and deepened my understanding of 
+                        modern web development practices.
+                    </p>
+                    <p class="about-description">
+                        I am actively seeking a <strong>Frontend Web Developer internship</strong> where I can 
+                        apply my skills, learn from industry professionals, and contribute to real-world projects 
+                        in a collaborative company environment.
+                    </p>
+
+                    <div class="about-info-cards">
+                        <div class="info-card">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Bhavnagar, Gujarat, India</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-university"></i>
+                            <div>
+                                <h4>Education</h4>
+                                <p>Diploma in IT (2023-2026)</p>
+                            </div>
+                        </div>
+                        <div class="info-card">
+                            <i class="fas fa-language"></i>
+                            <div>
+                                <h4>Languages</h4>
+                                <p>Hindi, Gujarati, English</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My <span class="gradient-text">Skills</span></h2>
+                <p class="section-subtitle">Technologies I work with</p>
+            </div>
+
+            <div class="skills-grid">
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="skill-icon">
+                        <i class="fab fa-html5"></i>
+                    </div>
+                    <h3>HTML5</h3>
+                    <p>Semantic markup and modern HTML practices</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="90"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="skill-icon">
+                        <i class="fab fa-css3-alt"></i>
+                    </div>
+                    <h3>CSS3</h3>
+                    <p>Responsive design, animations, and modern layouts</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="skill-icon">
+                        <i class="fab fa-js"></i>
+                    </div>
+                    <h3>JavaScript</h3>
+                    <p>Dynamic interactions and modern ES6+ features</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="skill-icon">
+                        <i class="fab fa-bootstrap"></i>
+                    </div>
+                    <h3>Bootstrap</h3>
+                    <p>Rapid development with responsive framework</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="85"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="500">
+                    <div class="skill-icon">
+                        <i class="fab fa-git-alt"></i>
+                    </div>
+                    <h3>Git</h3>
+                    <p>Version control and collaborative development</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="75"></div>
+                    </div>
+                </div>
+
+                <div class="skill-card" data-aos="zoom-in" data-aos-delay="600">
+                    <div class="skill-icon">
+                        <i class="fab fa-github"></i>
+                    </div>
+                    <h3>GitHub</h3>
+                    <p>Code hosting and project management</p>
+                    <div class="skill-bar">
+                        <div class="skill-progress" data-progress="80"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="education-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">My <span class="gradient-text">Education</span></h2>
+                <p class="section-subtitle">Academic background</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item" data-aos="fade-up">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">2023 - 2026</div>
+                        <h3>Diploma in Information Technology</h3>
+                        <h4>Gyanmanjari Innovative University</h4>
+                        <p>Bhavnagar, Gujarat, India</p>
+                        <p class="timeline-description">
+                            Currently in my 6th semester, focusing on web development technologies, 
+                            software engineering principles, and practical project implementation. 
+                            Actively engaged in hands-on projects and continuously improving technical skills.
+                        </p>
+                        <div class="timeline-highlights">
+                            <span><i class="fas fa-check"></i> Web Development</span>
+                            <span><i class="fas fa-check"></i> Frontend Technologies</span>
+                            <span><i class="fas fa-check"></i> Software Engineering</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-content" data-aos="zoom-in">
+                <h2>Interested in <span class="gradient-text">Working Together?</span></h2>
+                <p>I'm open to internship opportunities and collaborations. Let's create something amazing!</p>
+                <a href="contact.html" class="btn btn-primary-large">
+                    <span>Contact Me</span>
+                    <i class="fas fa-paper-plane"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-logo">
+                        <span class="logo-bracket">&lt;</span>
+                        <span class="logo-text">Shrey Shah</span>
+                        <span class="logo-bracket">/&gt;</span>
+                    </h3>
+                    <p>Frontend Web Developer passionate about creating beautiful and functional web experiences.</p>
+                    <div class="footer-social">
+                        <a href="https://github.com/shreyshah110" target="_blank"><i class="fab fa-github"></i></a>
+                        <a href="https://www.linkedin.com/in/shreyshah-88b6513a1" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="mailto:sshrey962@gmail.com"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="projects.html">Projects</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-envelope"></i> sshrey962@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Bhavnagar, Gujarat, India</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shrey Shah. Crafted with <i class="fas fa-heart"></i> and passion</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-to-top" id="scrollToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
